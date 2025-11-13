@@ -1,0 +1,1521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amber Lifesciences Pvt Ltd - Innovative Health. Healing Lives.</title>
+    <style>
+        /* DESIGN SYSTEM */
+        :root {
+  --color-white: rgba(255, 255, 255, 1);
+  --color-black: rgba(0, 0, 0, 1);
+  --color-cream-50: rgba(252, 252, 249, 1);
+  --color-cream-100: rgba(255, 255, 253, 1);
+  --color-gray-200: rgba(245, 245, 245, 1);
+  --color-gray-300: rgba(167, 169, 169, 1);
+  --color-gray-400: rgba(119, 124, 124, 1);
+  --color-slate-500: rgba(98, 108, 113, 1);
+  --color-brown-600: rgba(94, 82, 64, 1);
+  --color-charcoal-700: rgba(31, 33, 33, 1);
+  --color-charcoal-800: rgba(38, 40, 40, 1);
+  --color-slate-900: rgba(19, 52, 59, 1);
+  --color-teal-300: rgba(50, 184, 198, 1);
+  --color-teal-400: rgba(45, 166, 178, 1);
+  --color-teal-500: rgba(33, 128, 141, 1);
+  --color-teal-600: rgba(29, 116, 128, 1);
+  --color-teal-700: rgba(26, 104, 115, 1);
+  --color-teal-800: rgba(41, 150, 161, 1);
+  --color-red-400: rgba(255, 84, 89, 1);
+  --color-red-500: rgba(192, 21, 47, 1);
+  --color-orange-400: rgba(230, 129, 97, 1);
+  --color-orange-500: rgba(168, 75, 47, 1);
+  --color-brown-600-rgb: 94, 82, 64;
+  --color-teal-500-rgb: 33, 128, 141;
+  --color-slate-900-rgb: 19, 52, 59;
+  --color-slate-500-rgb: 98, 108, 113;
+  --color-red-500-rgb: 192, 21, 47;
+  --color-red-400-rgb: 255, 84, 89;
+  --color-orange-500-rgb: 168, 75, 47;
+  --color-orange-400-rgb: 230, 129, 97;
+  --color-bg-1: rgba(59, 130, 246, 0.08);
+  --color-bg-2: rgba(245, 158, 11, 0.08);
+  --color-bg-3: rgba(34, 197, 94, 0.08);
+  --color-bg-4: rgba(239, 68, 68, 0.08);
+  --color-bg-5: rgba(147, 51, 234, 0.08);
+  --color-bg-6: rgba(249, 115, 22, 0.08);
+  --color-bg-7: rgba(236, 72, 153, 0.08);
+  --color-bg-8: rgba(6, 182, 212, 0.08);
+  --color-background: var(--color-cream-50);
+  --color-surface: var(--color-cream-100);
+  --color-text: var(--color-slate-900);
+  --color-text-secondary: var(--color-slate-500);
+  --color-primary: var(--color-teal-500);
+  --color-primary-hover: var(--color-teal-600);
+  --color-primary-active: var(--color-teal-700);
+  --color-secondary: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-secondary-hover: rgba(var(--color-brown-600-rgb), 0.2);
+  --color-secondary-active: rgba(var(--color-brown-600-rgb), 0.25);
+  --color-border: rgba(var(--color-brown-600-rgb), 0.2);
+  --color-btn-primary-text: var(--color-cream-50);
+  --color-card-border: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-card-border-inner: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-error: var(--color-red-500);
+  --color-success: var(--color-teal-500);
+  --color-warning: var(--color-orange-500);
+  --color-info: var(--color-slate-500);
+  --color-focus-ring: rgba(var(--color-teal-500-rgb), 0.4);
+  --focus-ring: 0 0 0 3px var(--color-focus-ring);
+  --focus-outline: 2px solid var(--color-primary);
+  --font-family-base: "FKGroteskNeue", "Geist", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 20px;
+  --font-size-3xl: 24px;
+  --font-size-4xl: 30px;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 550;
+  --font-weight-bold: 600;
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --letter-spacing-tight: -0.01em;
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --radius-sm: 6px;
+  --radius-base: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.04), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.04), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-gray-400-rgb: 119, 124, 124;
+    --color-teal-300-rgb: 50, 184, 198;
+    --color-gray-300-rgb: 167, 169, 169;
+    --color-gray-200-rgb: 245, 245, 245;
+    --color-bg-1: rgba(29, 78, 216, 0.15);
+    --color-bg-2: rgba(180, 83, 9, 0.15);
+    --color-bg-3: rgba(21, 128, 61, 0.15);
+    --color-bg-4: rgba(185, 28, 28, 0.15);
+    --color-bg-5: rgba(107, 33, 168, 0.15);
+    --color-bg-6: rgba(194, 65, 12, 0.15);
+    --color-bg-7: rgba(190, 24, 93, 0.15);
+    --color-bg-8: rgba(8, 145, 178, 0.15);
+    --color-background: var(--color-charcoal-700);
+    --color-surface: var(--color-charcoal-800);
+    --color-text: var(--color-gray-200);
+    --color-text-secondary: rgba(var(--color-gray-300-rgb), 0.7);
+    --color-primary: var(--color-teal-300);
+    --color-primary-hover: var(--color-teal-400);
+    --color-primary-active: var(--color-teal-800);
+    --color-secondary: rgba(var(--color-gray-400-rgb), 0.15);
+    --color-secondary-hover: rgba(var(--color-gray-400-rgb), 0.25);
+    --color-secondary-active: rgba(var(--color-gray-400-rgb), 0.3);
+    --color-border: rgba(var(--color-gray-400-rgb), 0.3);
+    --color-error: var(--color-red-400);
+    --color-success: var(--color-teal-300);
+    --color-warning: var(--color-orange-400);
+    --color-info: var(--color-gray-300);
+    --color-focus-ring: rgba(var(--color-teal-300-rgb), 0.4);
+    --color-btn-primary-text: var(--color-slate-900);
+    --color-card-border: rgba(var(--color-gray-400-rgb), 0.2);
+    --color-card-border-inner: rgba(var(--color-gray-400-rgb), 0.15);
+  }
+}
+
+@font-face {
+  font-family: 'FKGroteskNeue';
+  src: url('https://r2cdn.perplexity.ai/fonts/FKGroteskNeue.woff2') format('woff2');
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family-base);
+  background-color: var(--color-background);
+  color: var(--color-text);
+  line-height: var(--line-height-normal);
+  font-size: var(--font-size-base);
+}
+
+/* CUSTOM PHARMACEUTICAL COLORS */
+.pharma-blue {
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+}
+
+.pharma-green {
+  background: linear-gradient(135deg, #065f46 0%, #10b981 100%);
+}
+
+.pharma-teal {
+  background: linear-gradient(135deg, var(--color-teal-700) 0%, var(--color-teal-400) 100%);
+}
+
+/* HEADER */
+.header {
+  position: sticky;
+  top: 0;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  z-index: 1000;
+  box-shadow: var(--shadow-sm);
+}
+
+.header-content {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: var(--space-16) var(--space-24);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.logo-sub {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  display: block;
+  margin-top: -4px;
+}
+
+.nav {
+  display: flex;
+  gap: var(--space-32);
+  align-items: center;
+}
+
+.nav-link {
+  color: var(--color-text);
+  text-decoration: none;
+  font-weight: var(--font-weight-medium);
+  transition: color var(--duration-fast);
+  cursor: pointer;
+}
+
+.nav-link:hover {
+  color: var(--color-primary);
+}
+
+.nav-link.active {
+  color: var(--color-primary);
+}
+
+/* HERO SECTION */
+.hero {
+  position: relative;
+  padding: 120px var(--space-24) 80px;
+  text-align: center;
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+  color: white;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="2" fill="white" opacity="0.1"/><circle cx="80" cy="40" r="3" fill="white" opacity="0.1"/><circle cx="40" cy="80" r="2" fill="white" opacity="0.1"/></svg>');
+  opacity: 0.3;
+}
+
+.hero-content {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-16);
+  line-height: 1.2;
+}
+
+.hero p {
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--space-32);
+  opacity: 0.95;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: var(--space-16);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* BANNER SECTIONS */
+.banner {
+  padding: 80px var(--space-24);
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.banner-content {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.banner h2 {
+  font-size: 36px;
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-16);
+}
+
+.banner p {
+  font-size: var(--font-size-lg);
+  opacity: 0.9;
+}
+
+/* STATS SECTION */
+.stats {
+  padding: 60px var(--space-24);
+  background: var(--color-surface);
+}
+
+.stats-grid {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--space-32);
+}
+
+.stat-card {
+  text-align: center;
+  padding: var(--space-32);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-1);
+  border: 1px solid var(--color-card-border);
+}
+
+.stat-number {
+  font-size: 48px;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+  margin-bottom: var(--space-8);
+}
+
+.stat-label {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-secondary);
+}
+
+/* SECTION */
+.section {
+  padding: 80px var(--space-24);
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-16);
+  color: var(--color-text);
+}
+
+.section-subtitle {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-secondary);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* SERVICES GRID */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-32);
+}
+
+.service-card {
+  padding: var(--space-32);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--duration-normal);
+  cursor: pointer;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.service-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: var(--radius-md);
+  background: var(--color-bg-1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--space-16);
+  font-size: 28px;
+}
+
+.service-name {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-8);
+}
+
+.service-full-name {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-12);
+}
+
+.service-description {
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-16);
+  line-height: 1.6;
+}
+
+/* PRODUCTS GRID */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--space-24);
+}
+
+.product-card {
+  padding: var(--space-24);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  text-align: center;
+  transition: all var(--duration-normal);
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-primary);
+}
+
+.product-icon {
+  font-size: 48px;
+  margin-bottom: var(--space-12);
+}
+
+.product-name {
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-lg);
+  color: var(--color-text);
+}
+
+/* CAPABILITIES LIST */
+.capabilities {
+  list-style: none;
+  margin-top: var(--space-16);
+}
+
+.capabilities li {
+  padding: var(--space-8) 0;
+  padding-left: var(--space-24);
+  position: relative;
+  color: var(--color-text-secondary);
+}
+
+.capabilities li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--color-primary);
+  font-weight: var(--font-weight-bold);
+}
+
+/* BUTTONS */
+.btn {
+  display: inline-block;
+  padding: var(--space-12) var(--space-32);
+  border-radius: var(--radius-base);
+  font-weight: var(--font-weight-medium);
+  text-decoration: none;
+  transition: all var(--duration-normal);
+  cursor: pointer;
+  border: none;
+  font-size: var(--font-size-base);
+  font-family: var(--font-family-base);
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: var(--color-btn-primary-text);
+}
+
+.btn-primary:hover {
+  background: var(--color-primary-hover);
+}
+
+.btn-secondary {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+}
+
+.btn-secondary:hover {
+  background: var(--color-secondary);
+}
+
+.btn-white {
+  background: white;
+  color: #1e3a8a;
+}
+
+.btn-white:hover {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+/* FAQ SECTION */
+.faq-list {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  margin-bottom: var(--space-16);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--color-surface);
+}
+
+.faq-question {
+  padding: var(--space-20);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: var(--font-weight-medium);
+  transition: background var(--duration-fast);
+}
+
+.faq-question:hover {
+  background: var(--color-secondary);
+}
+
+.faq-toggle {
+  color: var(--color-primary);
+  font-size: 20px;
+  transition: transform var(--duration-normal);
+}
+
+.faq-item.active .faq-toggle {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height var(--duration-normal);
+}
+
+.faq-answer-content {
+  padding: 0 var(--space-20) var(--space-20);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 500px;
+}
+
+/* CERTIFICATIONS */
+.certifications {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-32);
+  flex-wrap: wrap;
+  margin-top: var(--space-32);
+}
+
+.cert-badge {
+  padding: var(--space-16) var(--space-32);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-3);
+  border: 1px solid var(--color-card-border);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-lg);
+  color: var(--color-text);
+}
+
+/* CONTACT FORM */
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.contact-info {
+  padding: var(--space-32);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-1);
+}
+
+.contact-item {
+  margin-bottom: var(--space-24);
+}
+
+.contact-label {
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-8);
+  display: block;
+  color: var(--color-text);
+}
+
+.contact-value {
+  color: var(--color-text-secondary);
+}
+
+.contact-value a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.contact-value a:hover {
+  text-decoration: underline;
+}
+
+.form-group {
+  margin-bottom: var(--space-20);
+}
+
+.form-label {
+  display: block;
+  margin-bottom: var(--space-8);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text);
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  padding: var(--space-12);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-base);
+  font-size: var(--font-size-base);
+  font-family: var(--font-family-base);
+  background: var(--color-surface);
+  color: var(--color-text);
+  transition: border-color var(--duration-fast);
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* FOOTER */
+.footer {
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  padding: 60px var(--space-24) var(--space-32);
+}
+
+.footer-content {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 60px;
+  margin-bottom: var(--space-48);
+}
+
+.footer-section h3 {
+  margin-bottom: var(--space-16);
+  font-size: var(--font-size-xl);
+}
+
+.footer-section p,
+.footer-section a {
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-8);
+  display: block;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  color: var(--color-primary);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: var(--space-32);
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+/* PAGE CONTENT */
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+/* SERVICE DETAIL */
+.service-detail {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 60px var(--space-24);
+}
+
+.service-detail h2 {
+  font-size: 36px;
+  margin-bottom: var(--space-24);
+}
+
+.service-detail h3 {
+  font-size: var(--font-size-2xl);
+  margin: var(--space-32) 0 var(--space-16);
+}
+
+.back-button {
+  margin-bottom: var(--space-32);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: var(--font-weight-medium);
+}
+
+.back-button:hover {
+  text-decoration: underline;
+}
+
+/* WHY CHOOSE US */
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-24);
+  margin-top: var(--space-32);
+}
+
+.benefit-card {
+  padding: var(--space-24);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+}
+
+.benefit-card h4 {
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-12);
+  color: var(--color-primary);
+}
+
+.benefit-card p {
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .nav {
+    display: none;
+  }
+  
+  .hero h1 {
+    font-size: 32px;
+  }
+  
+  .banner h2 {
+    font-size: 28px;
+  }
+  
+  .section-title {
+    font-size: 28px;
+  }
+  
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: var(--space-32);
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ABOUT PAGE SPECIFIC */
+.mission-vision {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-32);
+  margin: var(--space-48) 0;
+}
+
+.mission-card,
+.vision-card {
+  padding: var(--space-32);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-2);
+  border: 1px solid var(--color-card-border);
+}
+
+.mission-card h3,
+.vision-card h3 {
+  font-size: var(--font-size-2xl);
+  margin-bottom: var(--space-16);
+  color: var(--color-primary);
+}
+
+@media (max-width: 768px) {
+  .mission-vision {
+    grid-template-columns: 1fr;
+  }
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--space-24);
+  margin-top: var(--space-32);
+}
+
+.value-card {
+  padding: var(--space-24);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  text-align: center;
+}
+
+.value-icon {
+  font-size: 36px;
+  margin-bottom: var(--space-12);
+}
+
+.value-card h4 {
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-8);
+}
+
+.value-card p {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+}
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-content">
+            <a href="#" class="logo" onclick="showPage('home'); return false;">
+                Amber Life
+                <span class="logo-sub">Pharmaceutical Excellence</span>
+            </a>
+            <nav class="nav">
+                <a class="nav-link active" onclick="showPage('home')">Home</a>
+                <a class="nav-link" onclick="showPage('services')">Services</a>
+                <a class="nav-link" onclick="showPage('products')">Products</a>
+                <a class="nav-link" onclick="showPage('about')">About Us</a>
+                <a class="nav-link" onclick="showPage('contact')">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HOME PAGE -->
+    <div id="home" class="page active">
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Innovative Health. Healing Lives.</h1>
+                <p>Leading the pharmaceutical industry with cutting-edge research and development</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-white" onclick="showPage('services')">Explore Services</button>
+                    <button class="btn btn-secondary" onclick="showPage('contact')">Partner With Us</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- BANNER 1 -->
+        <section class="banner pharma-teal">
+            <div class="banner-content">
+                <h2>We Are Amber</h2>
+                <p>Dedicated Drug Designer, Where Medicine Begins</p>
+            </div>
+        </section>
+
+        <!-- STATS SECTION -->
+        <section class="stats">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Exporting Countries</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">7000+</div>
+                    <div class="stat-label">Product Lines</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Clients Globally</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Ready Dossiers</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BANNER 2 -->
+        <section class="banner pharma-green">
+            <div class="banner-content">
+                <h2>The Right Chemistry</h2>
+                <p>Discovering Because it Matters</p>
+            </div>
+        </section>
+
+        <!-- SERVICES PREVIEW -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive pharmaceutical solutions tailored to your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" onclick="showServiceDetail('cmo')">
+                    <div class="service-icon">🏭</div>
+                    <h3 class="service-name">CMO</h3>
+                    <p class="service-full-name">Contract Manufacturing Organization</p>
+                    <p class="service-description">Providing outsourced manufacturing services for pharmaceutical formulations with regulatory compliance and quality assurance</p>
+                    <button class="btn btn-primary">Learn More</button>
+                </div>
+                <div class="service-card" onclick="showServiceDetail('cdmo')">
+                    <div class="service-icon">🔬</div>
+                    <h3 class="service-name">CDMO</h3>
+                    <p class="service-full-name">Contract Development and Manufacturing Organization</p>
+                    <p class="service-description">End-to-end development and manufacturing solutions from concept to commercial production</p>
+                    <button class="btn btn-primary">Learn More</button>
+                </div>
+                <div class="service-card" onclick="showServiceDetail('cro')">
+                    <div class="service-icon">📊</div>
+                    <h3 class="service-name">CRO</h3>
+                    <p class="service-full-name">Contract Research Organization</p>
+                    <p class="service-description">Comprehensive research services including preclinical, clinical, and post-marketing studies</p>
+                    <button class="btn btn-primary">Learn More</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- BANNER 3 -->
+        <section class="banner pharma-blue">
+            <div class="banner-content">
+                <h2>Striving Expertise Medicine</h2>
+                <p>The Medicine Maker</p>
+            </div>
+        </section>
+
+        <!-- WHY CHOOSE US -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose Amber Lifesciences</h2>
+                <p class="section-subtitle">Your trusted partner in pharmaceutical excellence</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <h4>🏆 Expert Regulatory Services</h4>
+                    <p>Comprehensive regulatory support to navigate global pharmaceutical standards</p>
+                </div>
+                <div class="benefit-card">
+                    <h4>💡 Innovative Solutions</h4>
+                    <p>Cutting-edge manufacturing technologies and research methodologies</p>
+                </div>
+                <div class="benefit-card">
+                    <h4>✓ WHO-GMP &amp; FDA Approved</h4>
+                    <p>Access to certified facilities meeting international quality standards</p>
+                </div>
+                <div class="benefit-card">
+                    <h4>🌍 Global Reach</h4>
+                    <p>Serving 500+ clients across 50+ countries worldwide</p>
+                </div>
+                <div class="benefit-card">
+                    <h4>⚡ 24/7 Support</h4>
+                    <p>Round-the-clock customer service and technical support</p>
+                </div>
+                <div class="benefit-card">
+                    <h4>❤️ Customer First</h4>
+                    <p>Dedicated to understanding and exceeding client expectations</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- SERVICES PAGE -->
+    <div id="services" class="page">
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive pharmaceutical solutions for global partners</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" onclick="showServiceDetail('cmo')">
+                    <div class="service-icon">🏭</div>
+                    <h3 class="service-name">CMO</h3>
+                    <p class="service-full-name">Contract Manufacturing Organization</p>
+                    <p class="service-description">Providing outsourced manufacturing services for pharmaceutical formulations with regulatory compliance and quality assurance</p>
+                    <ul class="capabilities">
+                        <li>Formulation Development</li>
+                        <li>Process Development</li>
+                        <li>Scale-up</li>
+                        <li>Quality Control</li>
+                        <li>Regulatory Support</li>
+                    </ul>
+                    <button class="btn btn-primary" style="margin-top: 16px;">Learn More</button>
+                </div>
+                <div class="service-card" onclick="showServiceDetail('cdmo')">
+                    <div class="service-icon">🔬</div>
+                    <h3 class="service-name">CDMO</h3>
+                    <p class="service-full-name">Contract Development and Manufacturing Organization</p>
+                    <p class="service-description">End-to-end development and manufacturing solutions from concept to commercial production</p>
+                    <ul class="capabilities">
+                        <li>Drug Development</li>
+                        <li>Analytical Method Development</li>
+                        <li>Clinical Trial Material Manufacturing</li>
+                        <li>Commercial Manufacturing</li>
+                        <li>Regulatory Affairs</li>
+                    </ul>
+                    <button class="btn btn-primary" style="margin-top: 16px;">Learn More</button>
+                </div>
+                <div class="service-card" onclick="showServiceDetail('cro')">
+                    <div class="service-icon">📊</div>
+                    <h3 class="service-name">CRO</h3>
+                    <p class="service-full-name">Contract Research Organization</p>
+                    <p class="service-description">Comprehensive research services including preclinical, clinical, and post-marketing studies</p>
+                    <ul class="capabilities">
+                        <li>Preclinical Research</li>
+                        <li>Clinical Trial Management</li>
+                        <li>Data Management</li>
+                        <li>Regulatory Affairs</li>
+                        <li>Pharmacovigilance</li>
+                    </ul>
+                    <button class="btn btn-primary" style="margin-top: 16px;">Learn More</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section class="section" style="background: var(--color-surface); margin-top: 60px; padding-top: 80px; padding-bottom: 80px;">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <span>What is a Contract Manufacturing Organization (CMO)?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            A CMO is a company that provides outsourced manufacturing services to pharmaceutical firms, specializing in the production of drug substances and formulations while ensuring regulatory compliance and quality standards.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <span>What services do CMOs offer?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            CMOs offer formulation development, drug product manufacturing, regulatory compliance, validation processes, packaging, and quality control services to help clients efficiently produce and launch their products.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <span>What is a CDMO?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            A CDMO (Contract Development and Manufacturing Organization) provides comprehensive services from drug development through commercial manufacturing, including analytical method development, scale-up, and regulatory support.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <span>Why choose Amber Lifesciences?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            We provide expert regulatory services, innovative manufacturing solutions, access to WHO-GMP and FDA-approved facilities, 24/7 support, and a customer-first approach to pharmaceutical development and manufacturing.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item" onclick="toggleFaq(this)">
+                    <div class="faq-question">
+                        <span>What certifications does Amber Lifesciences hold?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            We hold WHO-GMP, USFDA, EUGMP, and TGA certifications, ensuring that all products meet the highest international regulatory standards for pharmaceutical manufacturing and safety.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- SERVICE DETAIL PAGE -->
+    <div id="service-detail" class="page">
+        <div class="service-detail">
+            <a href="#" class="back-button" onclick="showPage('services'); return false;">← Back to Services</a>
+            <div id="service-detail-content"></div>
+        </div>
+    </div>
+
+    <!-- PRODUCTS PAGE -->
+    <div id="products" class="page">
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Our Product Range</h2>
+                <p class="section-subtitle">Comprehensive pharmaceutical products across multiple categories</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-icon">💊</div>
+                    <div class="product-name">Tablets</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">💉</div>
+                    <div class="product-name">Capsules</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🧬</div>
+                    <div class="product-name">Injections</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🧪</div>
+                    <div class="product-name">Syrups</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🧪</div>
+                    <div class="product-name">Dry Syrups</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">👁️</div>
+                    <div class="product-name">Eye Drops</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">💨</div>
+                    <div class="product-name">Inhalers</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🧴</div>
+                    <div class="product-name">Ointments</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🧴</div>
+                    <div class="product-name">Creams</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🧴</div>
+                    <div class="product-name">Lotions</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🌬️</div>
+                    <div class="product-name">Nasal Sprays</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">✨</div>
+                    <div class="product-name">Effervescent Powders</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🥤</div>
+                    <div class="product-name">Oral Liquids</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🧬</div>
+                    <div class="product-name">Human Albumin</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🔬</div>
+                    <div class="product-name">Biologics</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">⚗️</div>
+                    <div class="product-name">APIs</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">🧪</div>
+                    <div class="product-name">Intermediates</div>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">💧</div>
+                    <div class="product-name">Infusions</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ABOUT PAGE -->
+    <div id="about" class="page">
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">About Amber Lifesciences</h2>
+                <p class="section-subtitle">Leading pharmaceutical innovation for over a decade</p>
+            </div>
+
+            <div class="mission-vision">
+                <div class="mission-card">
+                    <h3>Our Mission</h3>
+                    <p>To be a dedicated drug designer where medicine begins, providing innovative pharmaceutical solutions that improve health outcomes and save lives globally. We are committed to excellence in manufacturing, research, and development while maintaining the highest standards of quality and regulatory compliance.</p>
+                </div>
+                <div class="vision-card">
+                    <h3>Our Vision</h3>
+                    <p>To be recognized as a global leader in pharmaceutical contract services, known for our innovative approach, quality excellence, and customer-first philosophy. We aspire to make quality healthcare accessible to all through strategic partnerships and continuous innovation.</p>
+                </div>
+            </div>
+
+            <div style="margin: 60px 0;">
+                <h3 style="text-align: center; font-size: 28px; margin-bottom: 32px;">Core Values</h3>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon">🎯</div>
+                        <h4>Excellence</h4>
+                        <p>Commitment to highest quality standards in everything we do</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">🤝</div>
+                        <h4>Integrity</h4>
+                        <p>Ethical practices and transparency in all our dealings</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">💡</div>
+                        <h4>Innovation</h4>
+                        <p>Continuous improvement and cutting-edge solutions</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">🌍</div>
+                        <h4>Global Reach</h4>
+                        <p>Serving clients across 50+ countries worldwide</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin: 60px 0; text-align: center;">
+                <h3 style="font-size: 28px; margin-bottom: 32px;">Our Certifications</h3>
+                <p style="color: var(--color-text-secondary); margin-bottom: 32px; max-width: 700px; margin-left: auto; margin-right: auto;">
+                    Amber Lifesciences holds international certifications ensuring the highest standards of pharmaceutical manufacturing and quality assurance.
+                </p>
+                <div class="certifications">
+                    <div class="cert-badge">WHO-GMP</div>
+                    <div class="cert-badge">USFDA</div>
+                    <div class="cert-badge">EUGMP</div>
+                    <div class="cert-badge">TGA</div>
+                </div>
+            </div>
+
+            <div style="background: var(--color-bg-1); padding: 48px; border-radius: var(--radius-lg); text-align: center; margin-top: 60px;">
+                <h3 style="font-size: 28px; margin-bottom: 16px;">Company Information</h3>
+                <p style="color: var(--color-text-secondary); margin-bottom: 24px;">Amber Lifesciences Pvt Ltd</p>
+                <p style="color: var(--color-text-secondary); margin-bottom: 8px;">📍 Navi Mumbai, Maharashtra, India</p>
+                <p style="color: var(--color-text-secondary); margin-bottom: 8px;">📞 +91 91370 77377</p>
+                <p style="color: var(--color-text-secondary);">✉️ info@amberlife.in</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- CONTACT PAGE -->
+    <div id="contact" class="page">
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's discuss how we can help your pharmaceutical business grow</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3 style="margin-bottom: 24px; font-size: 24px;">Contact Information</h3>
+                    <div class="contact-item">
+                        <span class="contact-label">Company</span>
+                        <span class="contact-value">Amber Lifesciences Pvt Ltd</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Address</span>
+                        <span class="contact-value">Navi Mumbai, Maharashtra, India</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Phone</span>
+                        <span class="contact-value"><a href="tel:+919137077377">+91 91370 77377</a></span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Email</span>
+                        <span class="contact-value"><a href="mailto:info@amberlife.in">info@amberlife.in</a></span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Business Hours</span>
+                        <span class="contact-value">Monday - Friday: 9:00 AM - 6:00 PM IST<br>24/7 Support Available</span>
+                    </div>
+                </div>
+                <div>
+                    <form id="contact-form" onsubmit="handleContactForm(event)">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Name *</label>
+                            <input type="text" id="name" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email *</label>
+                            <input type="email" id="email" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Phone</label>
+                            <input type="tel" id="phone" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="company">Company</label>
+                            <input type="text" id="company" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="message">Message *</label>
+                            <textarea id="message" class="form-textarea" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Amber Lifesciences</h3>
+                <p>Innovative Health. Healing Lives.</p>
+                <p style="margin-top: 16px;">Leading pharmaceutical contract services provider with global reach and world-class facilities.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="#" onclick="showPage('home'); return false;">Home</a>
+                <a href="#" onclick="showPage('services'); return false;">Services</a>
+                <a href="#" onclick="showPage('products'); return false;">Products</a>
+                <a href="#" onclick="showPage('about'); return false;">About Us</a>
+                <a href="#" onclick="showPage('contact'); return false;">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <a href="#" onclick="showServiceDetail('cmo'); return false;">CMO</a>
+                <a href="#" onclick="showServiceDetail('cdmo'); return false;">CDMO</a>
+                <a href="#" onclick="showServiceDetail('cro'); return false;">CRO</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Navi Mumbai, Maharashtra, India</p>
+                <p>Phone: +91 91370 77377</p>
+                <p>Email: info@amberlife.in</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Amber Lifesciences Pvt Ltd. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Page navigation
+        function showPage(pageId) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => page.classList.remove('active'));
+            
+            // Show selected page
+            document.getElementById(pageId).classList.add('active');
+            
+            // Update nav links
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => link.classList.remove('active'));
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+
+        // Service detail navigation
+        function showServiceDetail(serviceType) {
+            const services = {
+                cmo: {
+                    name: 'CMO',
+                    fullName: 'Contract Manufacturing Organization',
+                    description: 'Providing outsourced manufacturing services for pharmaceutical formulations with regulatory compliance and quality assurance',
+                    capabilities: [
+                        'Formulation Development',
+                        'Process Development',
+                        'Scale-up',
+                        'Quality Control',
+                        'Regulatory Support'
+                    ],
+                    benefits: [
+                        'Cost-effective production solutions',
+                        'Access to state-of-the-art facilities',
+                        'Regulatory compliance expertise',
+                        'Flexible manufacturing capacity',
+                        'Quality assurance and control'
+                    ]
+                },
+                cdmo: {
+                    name: 'CDMO',
+                    fullName: 'Contract Development and Manufacturing Organization',
+                    description: 'End-to-end development and manufacturing solutions from concept to commercial production',
+                    capabilities: [
+                        'Drug Development',
+                        'Analytical Method Development',
+                        'Clinical Trial Material Manufacturing',
+                        'Commercial Manufacturing',
+                        'Regulatory Affairs'
+                    ],
+                    benefits: [
+                        'Comprehensive development support',
+                        'Accelerated time-to-market',
+                        'Seamless transition from development to production',
+                        'Expert regulatory guidance',
+                        'Risk mitigation strategies'
+                    ]
+                },
+                cro: {
+                    name: 'CRO',
+                    fullName: 'Contract Research Organization',
+                    description: 'Comprehensive research services including preclinical, clinical, and post-marketing studies',
+                    capabilities: [
+                        'Preclinical Research',
+                        'Clinical Trial Management',
+                        'Data Management',
+                        'Regulatory Affairs',
+                        'Pharmacovigilance'
+                    ],
+                    benefits: [
+                        'Expert clinical research management',
+                        'Comprehensive data analysis',
+                        'Regulatory compliance support',
+                        'Global trial coordination',
+                        'Post-marketing surveillance'
+                    ]
+                }
+            };
+
+            const service = services[serviceType];
+            const content = `
+                <h2>${service.name} - ${service.fullName}</h2>
+                <p style="font-size: 18px; color: var(--color-text-secondary); margin-bottom: 32px;">${service.description}</p>
+                
+                <h3>Key Capabilities</h3>
+                <ul class="capabilities">
+                    ${service.capabilities.map(cap => `<li>${cap}</li>`).join('')}
+                </ul>
+                
+                <h3>Benefits</h3>
+                <ul class="capabilities">
+                    ${service.benefits.map(benefit => `<li>${benefit}</li>`).join('')}
+                </ul>
+                
+                <div style="margin-top: 48px; padding: 32px; background: var(--color-bg-1); border-radius: var(--radius-lg); text-align: center;">
+                    <h3 style="margin-bottom: 16px;">Ready to Get Started?</h3>
+                    <p style="color: var(--color-text-secondary); margin-bottom: 24px;">Contact us today to discuss how our ${service.name} services can help your business</p>
+                    <button class="btn btn-primary" onclick="showPage('contact')">Contact Us</button>
+                </div>
+            `;
+
+            document.getElementById('service-detail-content').innerHTML = content;
+            showPage('service-detail');
+        }
+
+        // FAQ toggle
+        function toggleFaq(element) {
+            element.classList.toggle('active');
+        }
+
+        // Contact form handler
+        function handleContactForm(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const company = document.getElementById('company').value;
+            const message = document.getElementById('message').value;
+            
+            alert(`Thank you for your message, ${name}! We will get back to you shortly at ${email}.`);
+            
+            // Reset form
+            document.getElementById('contact-form').reset();
+        }
+
+        // Smooth scroll behavior
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
